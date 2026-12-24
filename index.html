@@ -1,18 +1,18 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en" dir="ltr">
 
 <head>
     <meta charset="UTF-8">
 
     <!-- Page Title -->
-    <title>ارین جوان | برنامه نویس فول استک مشهد</title>
+    <title>Arian Javan | Full-Stack Developer — MR.JS1</title>
 
     <!-- Meta Tags -->
     <meta name="description"
-          content="ارین جوان - برنامه نویس فول استک با 6 سال سابقه کار در زمینه طراحی و توسعه وب. متخصص در React JS, Next JS, JavaScript, PHP, Laravel و شبکه.">
+          content="Arian Javan (MR.JS1) — Full-stack developer in Mashhad with 6 years of experience in React JS, Next JS, TypeScript, PHP, Laravel, Tailwind CSS, and Network Infrastructure.">
     <meta name="keywords"
-          content="برنامه نویس, فول استک, مشهد, react, next js, javascript, php, laravel, طراحی وب, توسعه وب, شبکه, bootstrap, tailwind">
-    <meta name="author" content="ارین جوان">
+          content="full-stack developer, Arian Javan, MR.JS1, react, next js, javascript, php, laravel, tailwind, mashhad">
+    <meta name="author" content="Arian Javan">
 
     <!-- Viewport Meta-->
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -31,10 +31,8 @@
     <meta property="og:description" content="رزومه حرفه‌ای!">
     <!-- Facebook Metadata End -->
 
-    <!-- Template Styles Start -->
-    <link rel="stylesheet" href="css/loaders/loader.css">
-    <link rel="stylesheet" type="text/css" href="css/plugins.css">
-    <link rel="stylesheet" type="text/css" href="css/main.css">
+    <!-- Hero & Redesigned Sections Styles (Tailwind v4 + Obsidian System) -->
+    <link rel="stylesheet" type="text/css" href="/dist/hero/hero.css">
     <!-- Template Styles End -->
 
     <!-- Custom Browser Color Start -->
@@ -46,11 +44,15 @@
     <!-- Custom Browser Color End -->
 </head>
 
-<body>
+<body class="hero-in-view">
+
+<!-- Cyber-Minimalist Hero Mount Start -->
+<div id="cyber-hero-root" dir="ltr"></div>
+<!-- Cyber-Minimalist Hero Mount End -->
 
 <!-- Loader Start -->
-<div id="loader" class="loader">
-    <div id="loaderContent" class="loader__content">
+<div id="loader" class="loader loaded">
+    <div id="loaderContent" class="loader__content fade-out">
         <div class="loader__shadow"></div>
         <div class="loader__box"></div>
     </div>
@@ -58,7 +60,7 @@
 <!-- Loader End -->
 
 <!-- Header Start -->
-<header id="header" class="header d-flex justify-content-between">
+<header id="header" class="header" aria-hidden="true" hidden>
 
     <!-- Navigation Menu Start -->
     <div class="header__navigation">
@@ -127,147 +129,8 @@
 <div id="content" class="content">
     <div class="content__wrapper">
 
-        <!-- Intro Section Start -->
-        <section id="home" class="main intro">
-
-            <!-- Headline Start -->
-            <div id="headline" class="headline d-flex align-items-start flex-column">
-                <p class="headline__subtitle animate-headline">
-                    <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="13px" height="13px"
-                         viewBox="0 0 13 13" fill="currentColor">
-                        <path fill="currentColor" d="M5.6,12.6c-0.5-0.8-0.7-2.4-1.7-3.5c-1-1-2.7-1.2-3.5-1.7C-0.1,7-0.1,6,0.4,5.6c0.8-0.5,2.3-0.6,3.5-1.8
-                  C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
-                  C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z"/>
-                    </svg>
-                    <span>درباره من</span>
-                </p>
-                <h1 class="headline__title animate-headline">من ارین هستم<br>برنامه نویس فول استک.</h1>
-                <div class="headline__btnholder d-flex flex-column flex-sm-row">
-                    <a class="btn mobile-vertical btn-default btn-hover btn-hover-accent-mobile animate-headline"
-                       href="#portfolio">
-                        <i class="ph-bold ph-squares-four"></i>
-                        <span class="btn-caption">نمونه کار های من</span>
-                    </a>
-                    <a class="btn mobile-vertical btn-default btn-hover btn-hover-outline-mobile animate-headline"
-                       href="#contact">
-                        <i class="ph-bold ph-chat-dots"></i>
-                        <span class="btn-caption">تماس با من</span>
-                    </a>
-                </div>
-            </div>
-            <!-- Headline End -->
-        </section>
-        <!-- Intro Section End -->
-
-        <!-- Portfolio Section Start -->
-        <section id="portfolio" class="inner inner-first portfolio">
-
-            <!-- Content Block - H2 Section Title Start -->
-            <div class="content__block section-grid-title">
-                <p class="h2__subtitle animate-in-up">
-                    <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="13px" height="13px"
-                         viewBox="0 0 13 13" fill="currentColor">
-                        <path fill="currentColor" d="M5.6,12.6c-0.5-0.8-0.7-2.4-1.7-3.5c-1-1-2.7-1.2-3.5-1.7C-0.1,7-0.1,6,0.4,5.6c0.8-0.5,2.3-0.6,3.5-1.8
-                  C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
-                  C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z"/>
-                    </svg>
-                    <span>نمونه‌کارها</span>
-                </p>
-                <h2 class="h2__title animate-in-up">پروژه هایی که انجام دادم</h2>
-            </div>
-            <!-- Content Block - H2 Section Title End -->
-
-            <!-- Content Block - Works Gallery Start -->
-            <div class="content__block grid-block">
-                <div class="container-fluid px-0 inner__gallery">
-                    <div class="row gx-0 my-gallery" itemscope itemtype="http://schema.org/ImageGallery">
-
-                        <!-- Works Gallery Single Item Start -->
-                        <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2"
-                                itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-                            <a href="https://dummyimage.com/1400x1400/3c3c3c/636363"
-                               data-image="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__link"
-                               itemprop="contentUrl" data-size="1400x1400">
-                                <img src="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__image"
-                                     itemprop="thumbnail" alt="پروژه فروشگاه اینترنتی">
-                            </a>
-                            <figcaption class="gallery__descr" itemprop="caption description">
-                                <h5>فروشگاه اینترنتی</h5>
-                                <div class="card__tags d-flex flex-wrap">
-                                    <span class="rounded-tag opposite">Laravel - Bootstrap</span>
-                                </div>
-                                <p class="small">توسعه فروشگاه اینترنتی با استفاده از فریمورک Laravel و بوت استرپ</p>
-                            </figcaption>
-                        </figure>
-                        <!-- Works Gallery Single Item End -->
-
-                        <!-- Works Gallery Single Item Start -->
-                        <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2"
-                                itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-                            <a href="https://dummyimage.com/1400x1400/3c3c3c/636363"
-                               data-image="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__link"
-                               itemprop="contentUrl" data-size="1400x1400">
-                                <img src="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__image"
-                                     itemprop="thumbnail" alt="پنل مدیریت سفارشی">
-                            </a>
-                            <figcaption class="gallery__descr" itemprop="caption description">
-                                <h5>پنل مدیریت</h5>
-                                <div class="card__tags d-flex flex-wrap">
-                                    <span class="rounded-tag opposite">React JS - Tailwind</span>
-                                </div>
-                                <p class="small">پیاده‌سازی پنل مدیریت با React JS و Tailwind CSS</p>
-                            </figcaption>
-                        </figure>
-                        <!-- Works Gallery Single Item End -->
-
-                        <!-- Works Gallery Single Item Start -->
-                        <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2"
-                                itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-                            <a href="https://dummyimage.com/1400x1400/3c3c3c/636363"
-                               data-image="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__link"
-                               itemprop="contentUrl" data-size="1400x1400">
-                                <img src="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__image"
-                                     itemprop="thumbnail" alt="وب اپلیکیشن شبکه اجتماعی">
-                            </a>
-                            <figcaption class="gallery__descr" itemprop="caption description">
-                                <h5>شبکه اجتماعی</h5>
-                                <div class="card__tags d-flex flex-wrap">
-                                    <span class="rounded-tag opposite">Next JS - MongoDB</span>
-                                </div>
-                                <p class="small">توسعه بخش فرانت‌اند شبکه اجتماعی با Next JS</p>
-                            </figcaption>
-                        </figure>
-                        <!-- Works Gallery Single Item End -->
-
-                        <!-- Works Gallery Single Item Start -->
-                        <figure class="col-12 col-md-6 gallery__item grid-item animate-card-2"
-                                itemprop="associatedMedia" itemscope itemtype="http://schema.org/ImageObject">
-                            <a href="https://dummyimage.com/1400x1400/3c3c3c/636363"
-                               data-image="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__link"
-                               itemprop="contentUrl" data-size="1400x1400">
-                                <img src="https://dummyimage.com/800x800/3c3c3c/636363" class="gallery__image"
-                                     itemprop="thumbnail" alt="سایت شرکتی">
-                            </a>
-                            <figcaption class="gallery__descr" itemprop="caption description">
-                                <h5>سایت شرکتی</h5>
-                                <div class="card__tags d-flex flex-wrap">
-                                    <span class="rounded-tag opposite">HTML - CSS - JavaScript</span>
-                                </div>
-                                <p class="small">طراحی و توسعه سایت شرکتی با استفاده از تکنولوژی‌های اصلی وب</p>
-                            </figcaption>
-                        </figure>
-                        <!-- Works Gallery Single Item End -->
-
-                    </div>
-                </div>
-            </div>
-            <!-- Content Block - Works Gallery End -->
-
-        </section>
-        <!-- Portfolio Section End -->
-
-        <!-- About Section Start -->
-        <section id="about" class="inner about">
+        <!-- About Section Start (Legacy #portfolio moved into obsidian CyberPortfolioSection) -->
+        <section id="legacy-about" class="inner inner-first about">
 
             <!-- Content Block - H2 Section Title Start -->
             <div class="content__block section-grid-title">
@@ -278,9 +141,9 @@
           C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
           C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z"/>
                     </svg>
-                    <span>درباره من</span>
+                    <span data-i18n="about.subtitle">About Me</span>
                 </p>
-                <h2 class="h2__title animate-in-up">برنامه نویس فول استک با 6 سال تجربه</h2>
+                <h2 class="h2__title animate-in-up" data-i18n="about.title">Full-Stack Developer with 6 Years of Experience</h2>
             </div>
             <!-- Content Block - H2 Section Title End -->
 
@@ -290,22 +153,22 @@
                     <!-- achievements single item -->
                     <div class="achievements__item d-flex flex-column grid-item animate-card-3">
                         <div class="achievements__card">
-                            <p class="achievements__number">۲۵+</p>
-                            <p class="achievements__descr">پروژه‌های انجام‌شده</p>
+                            <p class="achievements__number" data-i18n="about.stat1.num">25+</p>
+                            <p class="achievements__descr" data-i18n="about.stat1.label">Completed Projects</p>
                         </div>
                     </div>
                     <!-- achievements single item -->
                     <div class="achievements__item d-flex flex-column grid-item animate-card-3">
                         <div class="achievements__card">
-                            <p class="achievements__number">۶</p>
-                            <p class="achievements__descr">سال تجربه</p>
+                            <p class="achievements__number" data-i18n="about.stat2.num">6</p>
+                            <p class="achievements__descr" data-i18n="about.stat2.label">Years Experience</p>
                         </div>
                     </div>
                     <!-- achievements single item -->
                     <div class="achievements__item d-flex flex-column grid-item animate-card-3">
                         <div class="achievements__card">
-                            <p class="achievements__number">۱۵+</p>
-                            <p class="achievements__descr">مشتریان راضی</p>
+                            <p class="achievements__number" data-i18n="about.stat3.num">15+</p>
+                            <p class="achievements__descr" data-i18n="about.stat3.label">Happy Clients</p>
                         </div>
                     </div>
                 </div>
@@ -319,20 +182,19 @@
 
                         <!-- About Me Description Start -->
                         <div class="col-12 col-xl-8 grid-item about-descr">
-                            <p class="about-descr__text animate-in-up">
-                                من ارین جوان، یک برنامه نویس فول استک با 6 سال تجربه در زمینه طراحی و توسعه وب هستم. 
-                                تخصص اصلی من در تکنولوژی‌هایی مانند React JS, Next JS, JavaScript, PHP, Laravel, Bootstrap و Tailwind است.
-                                طی این سال‌ها توانسته‌ام در پروژه‌های مختلفی اعم از فروشگاه‌های اینترنتی، پنل‌های مدیریت، 
-                                سایت‌های شرکتی و شبکه‌های اجتماعی مشارکت داشته باشم.
+                            <p class="about-descr__text animate-in-up" data-i18n="about.p1">
+                                I'm Arian Javan, a full-stack developer with 6 years of experience in web design and engineering.
+                                My core expertise spans React JS, Next JS, JavaScript, PHP, Laravel, Bootstrap, and Tailwind CSS,
+                                delivering projects ranging from e-commerce platforms and custom admin dashboards to corporate websites and social networks.
                             </p>
-                            <p class="about-descr__text animate-in-up">
-                                همچنین دارای مدرک معتبر شبکه و دیپلم نرم افزار هستم که توانایی کار در زمینه‌های مختلف IT را دارم.
-                                محل سکونت من مشهد است و همیشه آماده همکاری در پروژه‌های جذاب و چالشی هستم.
+                            <p class="about-descr__text animate-in-up" data-i18n="about.p2">
+                                I also hold an accredited Network Certification and a Software Engineering diploma, equipping me to solve challenges across the IT stack.
+                                Based in Mashhad, I'm always ready to collaborate on ambitious and challenging projects.
                             </p>
                             <div class="btn-group about-descr__btnholder animate-in-up">
                                 <a class="btn mobile-vertical btn-default btn-hover btn-hover-accent" href="#contact">
                                     <i class="ph-bold ph-chat-dots"></i>
-                                    <span class="btn-caption">تماس با من</span>
+                                    <span class="btn-caption" data-i18n="about.cta">Contact Me</span>
                                 </a>
                             </div>
                         </div>
@@ -342,28 +204,28 @@
                         <div class="col-12 col-xl-4 grid-item about-info">
                             <div class="about-info__item animate-in-up">
                                 <h6>
-                                    <small class="top">نام</small>
-                                    ارین جوان
+                                    <small class="top" data-i18n="about.info.nameLabel">Name</small>
+                                    <span data-i18n="about.info.nameValue">Arian Javan</span>
                                 </h6>
                             </div>
                             <div class="about-info__item animate-in-up">
                                 <h6>
-                                    <small class="top">تلفن</small>
-                                    <a class="text-link-bold" href="tel:+989038227059">۹۰۳۸۲۲۷۰۵۹</a>
+                                    <small class="top" data-i18n="about.info.phoneLabel">Phone</small>
+                                    <a class="text-link-bold" href="tel:+989038227059" data-i18n="about.info.phoneValue">+98 903 822 7059</a>
                                 </h6>
                             </div>
                             <div class="about-info__item animate-in-up">
                                 <h6>
-                                    <small class="top">ایمیل</small>
+                                    <small class="top" data-i18n="about.info.emailLabel">Email</small>
                                     <a class="text-link-bold"
-                                       href="mailto:arianjswan@gmail.com?subject=پیام%20از%20سایت%20شما">arianjswan@gmail.com</a>
+                                       href="mailto:arianjswan@gmail.com?subject=Message%20from%20your%20portfolio">arianjswan@gmail.com</a>
                                 </h6>
                             </div>
                             <div class="about-info__item animate-in-up">
                                 <h6>
-                                    <small class="top">محل سکونت</small>
+                                    <small class="top" data-i18n="about.info.locationLabel">Location</small>
                                     <a class="text-link-bold" href="#"
-                                       target="_blank">مشهد</a>
+                                       target="_blank" data-i18n="about.info.locationValue">Mashhad</a>
                                 </h6>
                             </div>
                         </div>
@@ -382,15 +244,15 @@
                         <div class="col-12 col-md-6 cards__item grid-item animate-card-2">
                             <div class="cards__card d-flex flex-column">
                                 <div class="cards__descr">
-                                    <h4 class="cards__title animate-in-up">توسعه فرانت‌اند</h4>
+                                    <h4 class="cards__title animate-in-up" data-i18n="services.s1.title">Frontend Development</h4>
                                     <div class="cards__tags d-flex flex-wrap animate-in-up">
                                         <span class="rounded-tag tag-outline">React JS</span>
                                         <span class="rounded-tag tag-outline">Next JS</span>
                                     </div>
-                                    <p class="small cards__text animate-in-up">توسعه رابط کاربری مدرن و واکنش‌گرا با استفاده از React و Next JS</p>
+                                    <p class="small cards__text animate-in-up" data-i18n="services.s1.descr">Modern, responsive user interfaces engineered with React JS and Next JS.</p>
                                 </div>
                                 <div class="cards__image d-flex animate-in-up">
-                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="توسعه فرانت‌اند">
+                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="Frontend Development">
                                 </div>
                             </div>
                         </div>
@@ -398,15 +260,15 @@
                         <div class="col-12 col-md-6 cards__item grid-item animate-card-2">
                             <div class="cards__card d-flex flex-column">
                                 <div class="cards__descr">
-                                    <h4 class="cards__title animate-in-up">توسعه بک‌اند</h4>
+                                    <h4 class="cards__title animate-in-up" data-i18n="services.s2.title">Backend Engineering</h4>
                                     <div class="cards__tags d-flex flex-wrap animate-in-up">
                                         <span class="rounded-tag tag-outline">PHP</span>
                                         <span class="rounded-tag tag-outline">Laravel</span>
                                     </div>
-                                    <p class="small cards__text animate-in-up">توسعه APIهای قدرتمند و امن با PHP و فریمورک Laravel</p>
+                                    <p class="small cards__text animate-in-up" data-i18n="services.s2.descr">Scalable, secure APIs and server architectures built with PHP and Laravel.</p>
                                 </div>
                                 <div class="cards__image d-flex animate-in-up">
-                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="توسعه بک‌اند">
+                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="Backend Engineering">
                                 </div>
                             </div>
                         </div>
@@ -414,15 +276,15 @@
                         <div class="col-12 col-md-6 cards__item grid-item animate-card-2">
                             <div class="cards__card d-flex flex-column">
                                 <div class="cards__descr">
-                                    <h4 class="cards__title animate-in-up">طراحی UI/UX</h4>
+                                    <h4 class="cards__title animate-in-up" data-i18n="services.s3.title">UI/UX Design</h4>
                                     <div class="cards__tags d-flex flex-wrap animate-in-up">
                                         <span class="rounded-tag tag-outline">Bootstrap</span>
                                         <span class="rounded-tag tag-outline">Tailwind</span>
                                     </div>
-                                    <p class="small cards__text animate-in-up">طراحی رابط کاربری زیبا و تجربه کاربری روان با فریمورک‌های مدرن</p>
+                                    <p class="small cards__text animate-in-up" data-i18n="services.s3.descr">Clean visual systems and smooth user journeys crafted with Bootstrap and Tailwind.</p>
                                 </div>
                                 <div class="cards__image d-flex animate-in-up">
-                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="طراحی UI/UX">
+                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="UI/UX Design">
                                 </div>
                             </div>
                         </div>
@@ -430,15 +292,15 @@
                         <div class="col-12 col-md-6 cards__item grid-item animate-card-2">
                             <div class="cards__card d-flex flex-column">
                                 <div class="cards__descr">
-                                    <h4 class="cards__title animate-in-up">مشاوره شبکه</h4>
+                                    <h4 class="cards__title animate-in-up" data-i18n="services.s4.title">Network Consulting</h4>
                                     <div class="cards__tags d-flex flex-wrap animate-in-up">
                                         <span class="rounded-tag tag-outline">Network</span>
                                         <span class="rounded-tag tag-outline">Infrastructure</span>
                                     </div>
-                                    <p class="small cards__text animate-in-up">مشاوره و راه‌اندازی زیرساخت شبکه و امنیت اطلاعات</p>
+                                    <p class="small cards__text animate-in-up" data-i18n="services.s4.descr">Network infrastructure planning, hardening, and security advisory.</p>
                                 </div>
                                 <div class="cards__image d-flex animate-in-up">
-                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="مشاوره شبکه">
+                                    <img src="https://dummyimage.com/1200x900/4d4d4d/636363" alt="Network Consulting">
                                 </div>
                             </div>
                         </div>
@@ -452,7 +314,7 @@
         <!-- About Section End -->
 
         <!-- Resume Section Start -->
-        <section id="resume" class="inner resume">
+        <section id="legacy-resume" class="inner resume">
 
             <!-- Content Block - H2 Section Title Start -->
             <div class="content__block block-large">
@@ -463,12 +325,11 @@
           C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
           C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z"/>
                     </svg>
-                    <span>رزومه</span>
+                    <span data-i18n="resume.subtitle">Resume</span>
                 </p>
-                <h2 class="h2__title animate-in-up">تحصیلات و تجربه عملی</h2>
-                <p class="h2__text animate-in-up">
-                    با 6 سال تجربه در زمینه توسعه وب و شبکه، توانسته‌ام در پروژه‌های مختلفی مشارکت داشته باشم و 
-                    مهارت‌های فنی خود را به‌روز نگه دارم. همیشه به دنبال یادگیری تکنولوژی‌های جدید هستم.
+                <h2 class="h2__title animate-in-up" data-i18n="resume.title">Education &amp; Hands-On Experience</h2>
+                <p class="h2__text animate-in-up" data-i18n="resume.intro">
+                    Across 6 years in web development and networking, I have delivered diverse production systems while continuously sharpening my stack with modern technologies.
                 </p>
             </div>
             <!-- Content Block - H2 Section Title End -->
@@ -478,7 +339,7 @@
 
                 <!-- H3 Block Start -->
                 <div class="section-h3">
-                    <h3 class="h3__title animate-in-up">مدارک تحصیلی و آکادمیک </h3>
+                    <h3 class="h3__title animate-in-up" data-i18n="resume.edu.heading">Education &amp; Certifications</h3>
                 </div>
                 <!-- H3 Block End -->
 
@@ -487,46 +348,46 @@
                     <!-- education single item -->
                     <div class="row g-0 resume-lines__item animate-in-up">
                         <div class="col-12 col-md-2">
-                            <span class="resume-lines__date animate-in-up">۱۳۹۸ - اکنون</span>
+                            <span class="resume-lines__date animate-in-up" data-i18n="resume.edu1.date">2019 - Present</span>
                         </div>
                         <div class="col-12 col-md-5">
-                            <h5 class="resume-lines__title animate-in-up">مهندسی نرم افزار</h5>
-                            <p class="resume-lines__source animate-in-up">دانشگاه غیرانتفاعی
-                                <a href="#0" class="text-link-bold" target="_blank">پیام نور مشهد</a>
+                            <h5 class="resume-lines__title animate-in-up" data-i18n="resume.edu1.title">Software Engineering</h5>
+                            <p class="resume-lines__source animate-in-up"><span data-i18n="resume.edu1.prefix">University —</span>
+                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="resume.edu1.school">Payame Noor Mashhad</a>
                             </p>
                         </div>
                         <div class="col-12 col-md-5">
-                            <p class="small resume-lines__descr animate-in-up">ادامه تحصیل در مقطع کارشناسی نرم افزار</p>
+                            <p class="small resume-lines__descr animate-in-up" data-i18n="resume.edu1.descr">Pursuing Bachelor's degree in Software Engineering.</p>
                         </div>
                     </div>
                     <!-- education single item -->
                     <div class="row g-0 resume-lines__item animate-in-up">
                         <div class="col-12 col-md-2">
-                            <span class="resume-lines__date animate-in-up">۱۳۹۶ - ۱۳۹۸</span>
+                            <span class="resume-lines__date animate-in-up" data-i18n="resume.edu2.date">2017 - 2019</span>
                         </div>
                         <div class="col-12 col-md-5">
-                            <h5 class="resume-lines__title animate-in-up">دیپلم نرم افزار</h5>
-                            <p class="resume-lines__source animate-in-up">دانشکده
-                                <a href="#0" class="text-link-bold" target="_blank">فنی و حرفه‌ای</a>
+                            <h5 class="resume-lines__title animate-in-up" data-i18n="resume.edu2.title">Software Diploma</h5>
+                            <p class="resume-lines__source animate-in-up"><span data-i18n="resume.edu2.prefix">Technical College —</span>
+                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="resume.edu2.school">Vocational &amp; Technical Institute</a>
                             </p>
                         </div>
                         <div class="col-12 col-md-5">
-                            <p class="small resume-lines__descr animate-in-up">مدرک دیپلم نرم افزار و کامپیوتر</p>
+                            <p class="small resume-lines__descr animate-in-up" data-i18n="resume.edu2.descr">Accredited Computer &amp; Software Engineering diploma.</p>
                         </div>
                     </div>
                     <!-- education single item -->
                     <div class="row g-0 resume-lines__item animate-in-up">
                         <div class="col-12 col-md-2">
-                            <span class="resume-lines__date animate-in-up">۱۳۹۷</span>
+                            <span class="resume-lines__date animate-in-up" data-i18n="resume.edu3.date">2018</span>
                         </div>
                         <div class="col-12 col-md-5">
-                            <h5 class="resume-lines__title animate-in-up">مدرک شبکه</h5>
-                            <p class="resume-lines__source animate-in-up">مرکز
-                                <a href="#0" class="text-link-bold" target="_blank">آموزش فنی و حرفه‌ای</a>
+                            <h5 class="resume-lines__title animate-in-up" data-i18n="resume.edu3.title">Network Certification</h5>
+                            <p class="resume-lines__source animate-in-up"><span data-i18n="resume.edu3.prefix">Institute —</span>
+                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="resume.edu3.school">Technical Training Center</a>
                             </p>
                         </div>
                         <div class="col-12 col-md-5">
-                            <p class="small resume-lines__descr animate-in-up">گذراندن دوره تخصصی شبکه و دریافت مدرک معتبر</p>
+                            <p class="small resume-lines__descr animate-in-up" data-i18n="resume.edu3.descr">Completed specialized network engineering track with official certification.</p>
                         </div>
                     </div>
                 </div>
@@ -540,7 +401,7 @@
 
                 <!-- H3 Block Start -->
                 <div class="section-h3">
-                    <h3 class="h3__title animate-in-up">تجربه کاری</h3>
+                    <h3 class="h3__title animate-in-up" data-i18n="resume.exp.heading">Work Experience</h3>
                 </div>
                 <!-- H3 Block End -->
 
@@ -549,46 +410,46 @@
                     <!-- experience single item -->
                     <div class="row g-0 resume-lines__item animate-in-up">
                         <div class="col-12 col-md-2">
-                            <span class="resume-lines__date animate-in-up">۱۴۰۰ - اکنون</span>
+                            <span class="resume-lines__date animate-in-up" data-i18n="resume.exp1.date">2021 - Present</span>
                         </div>
                         <div class="col-12 col-md-5">
-                            <h5 class="resume-lines__title animate-in-up">برنامه نویس فول استک</h5>
-                            <p class="resume-lines__source animate-in-up">در
-                                <a href="#0" class="text-link-bold" target="_blank">شرکت فناوران اطلاعات</a>
+                            <h5 class="resume-lines__title animate-in-up" data-i18n="resume.exp1.title">Full-Stack Developer</h5>
+                            <p class="resume-lines__source animate-in-up"><span data-i18n="resume.exp1.prefix">At</span>
+                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="resume.exp1.company">Fanavaran Ettelaat Co.</a>
                             </p>
                         </div>
                         <div class="col-12 col-md-5">
-                            <p class="small resume-lines__descr animate-in-up">توسعه پروژه‌های تحت وب با استفاده از تکنولوژی‌های مدرن</p>
+                            <p class="small resume-lines__descr animate-in-up" data-i18n="resume.exp1.descr">Engineering production web platforms using modern frontend &amp; backend stacks.</p>
                         </div>
                     </div>
                     <!-- experience single item -->
                     <div class="row g-0 resume-lines__item animate-in-up">
                         <div class="col-12 col-md-2">
-                            <span class="resume-lines__date animate-in-up">۱۳۹۸ - ۱۴۰۰</span>
+                            <span class="resume-lines__date animate-in-up" data-i18n="resume.exp2.date">2019 - 2021</span>
                         </div>
                         <div class="col-12 col-md-5">
-                            <h5 class="resume-lines__title animate-in-up">برنامه نویس بک اند</h5>
-                            <p class="resume-lines__source animate-in-up">در
-                                <a href="#0" class="text-link-bold" target="_blank">استارت‌آپ تجارت الکترونیک</a>
+                            <h5 class="resume-lines__title animate-in-up" data-i18n="resume.exp2.title">Backend Developer</h5>
+                            <p class="resume-lines__source animate-in-up"><span data-i18n="resume.exp2.prefix">At</span>
+                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="resume.exp2.company">E-Commerce Startup</a>
                             </p>
                         </div>
                         <div class="col-12 col-md-5">
-                            <p class="small resume-lines__descr animate-in-up">توسعه بک‌اند فروشگاه‌های اینترنتی با PHP و Laravel</p>
+                            <p class="small resume-lines__descr animate-in-up" data-i18n="resume.exp2.descr">Built e-commerce server architectures and APIs powered by PHP and Laravel.</p>
                         </div>
                     </div>
                     <!-- experience single item -->
                     <div class="row g-0 resume-lines__item animate-in-up">
                         <div class="col-12 col-md-2">
-                            <span class="resume-lines__date animate-in-up">۱۳۹۶ - ۱۳۹۸</span>
+                            <span class="resume-lines__date animate-in-up" data-i18n="resume.exp3.date">2017 - 2019</span>
                         </div>
                         <div class="col-12 col-md-5">
-                            <h5 class="resume-lines__title animate-in-up">توسعه دهنده فرانت‌اند</h5>
-                            <p class="resume-lines__source animate-in-up">در
-                                <a href="#0" class="text-link-bold" target="_blank">آژانس طراحی وب</a>
+                            <h5 class="resume-lines__title animate-in-up" data-i18n="resume.exp3.title">Frontend Developer</h5>
+                            <p class="resume-lines__source animate-in-up"><span data-i18n="resume.exp3.prefix">At</span>
+                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="resume.exp3.company">Web Design Studio</a>
                             </p>
                         </div>
                         <div class="col-12 col-md-5">
-                            <p class="small resume-lines__descr animate-in-up">طراحی و توسعه رابط کاربری سایت‌های شرکتی</p>
+                            <p class="small resume-lines__descr animate-in-up" data-i18n="resume.exp3.descr">Designed and implemented responsive corporate websites and UI systems.</p>
                         </div>
                     </div>
                 </div>
@@ -597,85 +458,7 @@
             </div>
             <!-- Content Block - Experience End -->
 
-            <!-- Content Block - H3 Block Start -->
-            <div class="content__block">
-                <div class="section-h3 section-h3-grid">
-                    <h3 class="h3__title animate-in-up">تخصص های من</h3>
-                </div>
-            </div>
-            <!-- Content Block - H3 Block End -->
-
-            <!-- Content Block - Tools List Start -->
-            <div class="content__block grid-block block-large">
-                <!-- Tools List Start -->
-                <div class="tools-cards d-flex justify-content-start flex-wrap">
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/React-icon.svg.png"
-                                 alt="آیکون React JS">
-                            <h6 class="tools-cards__caption animate-in-up">React JS</h6>
-                        </div>
-                    </div>
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/next-js.svg"
-                                 alt="آیکون Next JS">
-                            <h6 class="tools-cards__caption animate-in-up">Next JS</h6>
-                        </div>
-                    </div>
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/javascript.png"
-                                 alt="آیکون Javascript">
-                            <h6 class="tools-cards__caption animate-in-up">Javascript</h6>
-                        </div>
-                    </div>
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/php.svg"
-                                 alt="آیکون PHP">
-                            <h6 class="tools-cards__caption animate-in-up">PHP</h6>
-                        </div>
-                    </div>
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/laravel.webp"
-                                 alt="آیکون Laravel">
-                            <h6 class="tools-cards__caption animate-in-up">Laravel</h6>
-                        </div>
-                    </div>
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/bootstrap.svg" alt="آیکون Bootstrap">
-                            <h6 class="tools-cards__caption animate-in-up">Bootstrap</h6>
-                        </div>
-                    </div>
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/tailwindcss.svg"
-                                 alt="آیکون Tailwind">
-                            <h6 class="tools-cards__caption animate-in-up">Tailwind</h6>
-                        </div>
-                    </div>
-                    <!-- tools single item -->
-                    <div class="tools-cards__item d-flex grid-item-s animate-card-5">
-                        <div class="tools-cards__card">
-                            <img class="tools-cards__icon animate-in-up" src="img/icons/network.png"
-                                 alt="آیکون Network">
-                            <h6 class="tools-cards__caption animate-in-up">Network</h6>
-                        </div>
-                    </div>
-                </div>
-                <!-- Tools List End -->
-            </div>
-            <!-- Content Block - Tools List End -->
+            <!-- Legacy tools-cards moved to dedicated #skills CyberSkillsSection -->
 
             <!-- Content Block - H2 Block Start -->
             <div class="content__block section-title">
@@ -686,9 +469,9 @@
           C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
           C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z"/>
                     </svg>
-                    <span>نظرات مشتریان</span>
+                    <span data-i18n="testimonials.subtitle">Testimonials</span>
                 </p>
-                <h2 class="h2__title animate-in-up">مشتریان درباره من چه می‌گویند</h2>
+                <h2 class="h2__title animate-in-up" data-i18n="testimonials.title">What Clients Say About Working With Me</h2>
             </div>
             <!-- Content Block - H2 Block End -->
 
@@ -706,12 +489,12 @@
                                 <div class="testimonials-card animate-in-up">
                                     <div class="testimonials-card__tauthor d-flex animate-in-up">
                                         <div class="tauthor__avatar ms-3">
-                                            <img src="https://dummyimage.com/400x400/4d4d4d/636363" alt="رضا محمدی">
+                                            <img src="https://dummyimage.com/400x400/4d4d4d/636363" alt="Reza Mohammadi">
                                         </div>
                                         <div class="tauthor__info d-flex flex-column justify-content-center">
-                                            <p class="tauthor__name">رضا محمدی</p>
-                                            <p class="tauthor__position">مدیر فناوری اطلاعات در
-                                                <a href="#0" class="text-link-bold" target="_blank">شرکت نوین پردازش</a>
+                                            <p class="tauthor__name" data-i18n="testimonials.t1.name">Reza Mohammadi</p>
+                                            <p class="tauthor__position"><span data-i18n="testimonials.t1.rolePrefix">IT Director at</span>
+                                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="testimonials.t1.company">Novin Pardazesh Co.</a>
                                             </p>
                                             <div class="tauthor__rating d-flex">
                                                 <i class="ph-fill ph-star"></i>
@@ -723,11 +506,11 @@
                                         </div>
                                     </div>
                                     <div class="testimonials-card__descr animate-in-up">
-                                        <p>ارین جوان یک برنامه نویس بسیار حرفه‌ای است. پروژه فروشگاه اینترنتی ما را با کیفیت بالا و در زمان تعیین شده تحویل داد. توصیه می‌کنم برای پروژه‌های وب حتماً با او همکاری کنید.</p>
+                                        <p data-i18n="testimonials.t1.quote">Arian Javan is a dedicated, highly skilled developer. He delivered our e-commerce platform with exceptional quality and right on schedule. Strongly recommended for web projects.</p>
                                     </div>
                                     <div class="testimonials-card__btnholder animate-in-up">
-                                        <a class="btn mobile-vertical btn-line btn-transparent slide-right" href="#0">
-                                            <span class="btn-caption">مشاهده پروژه</span>
+                                        <a class="btn mobile-vertical btn-line btn-transparent slide-right" href="#portfolio">
+                                            <span class="btn-caption" data-i18n="testimonials.cta">View Project</span>
                                             <i class="ph-bold ph-arrow-right"></i>
                                         </a>
                                     </div>
@@ -738,12 +521,12 @@
                                 <div class="testimonials-card animate-in-up">
                                     <div class="testimonials-card__tauthor d-flex animate-in-up">
                                         <div class="tauthor__avatar ms-3">
-                                            <img src="https://dummyimage.com/400x400/4d4d4d/636363" alt="سارا احمدی">
+                                            <img src="https://dummyimage.com/400x400/4d4d4d/636363" alt="Sara Ahmadi">
                                         </div>
                                         <div class="tauthor__info d-flex flex-column justify-content-center">
-                                            <p class="tauthor__name">سارا احمدی</p>
-                                            <p class="tauthor__position">مدیر محصول در
-                                                <a href="#0" class="text-link-bold" target="_blank">استارت‌آپ نوآوران</a>
+                                            <p class="tauthor__name" data-i18n="testimonials.t2.name">Sara Ahmadi</p>
+                                            <p class="tauthor__position"><span data-i18n="testimonials.t2.rolePrefix">Product Manager at</span>
+                                                <a href="#0" class="text-link-bold" target="_blank" data-i18n="testimonials.t2.company">Noavaran Startup</a>
                                             </p>
                                             <div class="tauthor__rating d-flex">
                                                 <i class="ph-fill ph-star"></i>
@@ -755,11 +538,11 @@
                                         </div>
                                     </div>
                                     <div class="testimonials-card__descr animate-in-up">
-                                        <p>همکاری با ارین تجربه بسیار خوبی بود. او در طراحی و توسعه پنل مدیریت ما کمک بزرگی کرد. مهارت‌های قوی در React و Laravel دارد و همیشه راه‌حل‌های خلاقانه ارائه می‌دهد.</p>
+                                        <p data-i18n="testimonials.t2.quote">Working with Arian was a great experience. He played a key role in designing and building our admin dashboard, bringing strong React and Laravel expertise plus creative problem solving.</p>
                                     </div>
                                     <div class="testimonials-card__btnholder animate-in-up">
-                                        <a class="btn mobile-vertical btn-line btn-transparent slide-right" href="#0">
-                                            <span class="btn-caption">مشاهده پروژه</span>
+                                        <a class="btn mobile-vertical btn-line btn-transparent slide-right" href="#portfolio">
+                                            <span class="btn-caption" data-i18n="testimonials.cta">View Project</span>
                                             <i class="ph-bold ph-arrow-right"></i>
                                         </a>
                                     </div>
@@ -788,7 +571,7 @@
         <!-- Resume Section End -->
 
         <!-- Contact Section Start -->
-        <section id="contact" class="inner contact">
+        <section id="legacy-contact" class="inner contact">
 
             <!-- Content Block - H2 Section Title Start -->
             <div class="content__block section-title">
@@ -799,9 +582,9 @@
           C5,2.8,5.1,1.2,5.6,0.4C6-0.1,7-0.1,7.4,0.4c0.5,0.8,0.7,2.4,1.8,3.5c1.2,1.2,2.6,1.2,3.5,1.7c0.6,0.4,0.6,1.4,0,1.7
           C11.8,7.9,10.2,8,9.1,9.1c-1,1-1.2,2.7-1.7,3.5C7,13.1,6,13.1,5.6,12.6z"/>
                     </svg>
-                    <span>تماس</span>
+                    <span data-i18n="contact.subtitle">Contact</span>
                 </p>
-                <h2 class="h2__title animate-in-up">آماده همکاری در پروژه‌های شما</h2>
+                <h2 class="h2__title animate-in-up" data-i18n="contact.title">Ready to Collaborate on Your Next Project</h2>
             </div>
             <!-- Content Block - H2 Section Title End -->
 
@@ -810,41 +593,86 @@
                 <div class="form-container">
 
                     <!-- Reply Messages Start -->
-                    <div class="form__reply centered text-center">
-                        <i class="ph-bold ph-smiley reply__icon"></i>
-                        <p class="reply__title">انجام شد!</p>
-                        <span class="reply__text">از پیام شما متشکرم. به زودی پاسخ می‌دهم.</span>
+                    <div class="form__reply centered text-center" id="form-reply" role="status" aria-live="polite" aria-hidden="true">
+                        <div class="reply__badge" aria-hidden="true">
+                            <svg class="reply__checkmark" viewBox="0 0 52 52" width="52" height="52">
+                                <circle class="reply__checkmark-circle" cx="26" cy="26" r="24" fill="none"/>
+                                <path class="reply__checkmark-check" fill="none" d="M15 27.2l7.2 7.2L37.5 19"/>
+                            </svg>
+                        </div>
+                        <p class="reply__title" id="reply-title" data-i18n="contact.replyTitle">Message sent successfully!</p>
+                        <p class="reply__text" id="reply-text" data-i18n="contact.replyText">Thank you for reaching out. I will get back to you shortly.</p>
+                        <div class="reply__meta">
+                            <span><span data-i18n="contact.refLabel">Reference:</span> <strong class="reply__code" id="reply-ref-code" dir="ltr">MRJ-0000</strong></span>
+                            <span aria-hidden="true">·</span>
+                            <span id="reply-email" dir="ltr"></span>
+                        </div>
+                        <div class="reply__actions">
+                            <button type="button" class="btn btn-default btn-hover btn-hover-accent reply__btn" id="send-another-btn">
+                                <span class="btn-caption" data-i18n="contact.sendAnother">Send another message</span>
+                                <i class="ph-bold ph-arrow-counter-clockwise" aria-hidden="true"></i>
+                            </button>
+                            <button type="button" class="btn btn-default btn-hover btn-hover-outline reply__btn" id="copy-ref-btn">
+                                <span class="btn-caption" data-i18n="contact.copyRef">Copy reference code</span>
+                                <i class="ph-bold ph-copy" aria-hidden="true"></i>
+                            </button>
+                        </div>
                     </div>
                     <!-- Reply Messages End -->
 
                     <!-- Contact Form Start -->
-                    <form class="form contact-form" id="contact-form">
+                    <form class="form contact-form" id="contact-form" novalidate>
+                        <!-- Interactive Error Alert Banner Start -->
+                        <div class="form-alert form-alert--error" id="form-error-banner" role="alert" aria-live="assertive" hidden>
+                            <div class="form-alert__icon" aria-hidden="true">
+                                <i class="ph-bold ph-warning-circle"></i>
+                            </div>
+                            <div class="form-alert__body">
+                                <p class="form-alert__title" id="form-error-title" data-i18n="contact.errTitle">Failed to send message</p>
+                                <p class="form-alert__text" id="form-error-text" data-i18n="contact.errText">Please review the highlighted fields and try again.</p>
+                            </div>
+                            <div class="form-alert__actions">
+                                <button type="button" class="form-alert__retry" id="form-retry-btn" hidden>
+                                    <i class="ph-bold ph-arrow-clockwise" aria-hidden="true"></i>
+                                    <span data-i18n="contact.retry">Try again</span>
+                                </button>
+                                <button type="button" class="form-alert__close" id="form-error-close" aria-label="Close error message">
+                                    <i class="ph-bold ph-x" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Interactive Error Alert Banner End -->
+
                         <!-- Hidden Required Fields -->
-                        <input type="hidden" name="project_name" value="رزومه آریان جوان">
+                        <input type="hidden" name="project_name" value="Arian Javan Portfolio">
                         <input type="hidden" name="admin_email" value="arianjswan@gmail.com">
-                        <input type="hidden" name="form_subject" value="پیام از رزومه آنلاین">
+                        <input type="hidden" name="form_subject" value="Portfolio Contact Message">
                         <!-- END Hidden Required Fields-->
                         <div class="container-fluid p-0">
                             <div class="row gx-0">
                                 <div class="col-12 col-md-6 form__item animate-in-up">
-                                    <input type="text" name="Name" placeholder="نام شما*" required>
+                                    <input type="text" name="Name" data-i18n-placeholder="Name" placeholder="Your Name*" aria-label="Your Name" aria-describedby="err-name" required>
+                                    <span class="form__error" id="err-name" data-error-for="Name" role="alert"></span>
                                 </div>
                                 <div class="col-12 col-md-6 form__item animate-in-up">
-                                    <input type="text" name="Company" placeholder="نام شرکت">
+                                    <input type="text" name="Company" data-i18n-placeholder="Company" placeholder="Company Name" aria-label="Company Name">
                                 </div>
                                 <div class="col-12 col-md-6 form__item animate-in-up">
-                                    <input type="email" name="E-mail" placeholder="آدرس ایمیل*" required>
+                                    <input type="email" name="E-mail" data-i18n-placeholder="E-mail" placeholder="Email Address*" aria-label="Email Address" aria-describedby="err-email" required>
+                                    <span class="form__error" id="err-email" data-error-for="E-mail" role="alert"></span>
                                 </div>
                                 <div class="col-12 col-md-6 form__item animate-in-up">
-                                    <input type="tel" name="Phone" placeholder="شماره تلفن*" required>
+                                    <input type="tel" name="Phone" data-i18n-placeholder="Phone" placeholder="Phone Number*" aria-label="Phone Number" aria-describedby="err-phone" required>
+                                    <span class="form__error" id="err-phone" data-error-for="Phone" role="alert"></span>
                                 </div>
                                 <div class="col-12 form__item animate-in-up">
-                                    <textarea name="Message" placeholder="توضیحات پروژه*" required></textarea>
+                                    <textarea name="Message" data-i18n-placeholder="Message" placeholder="Project Details*" aria-label="Project Details" aria-describedby="err-message" required></textarea>
+                                    <span class="form__error" id="err-message" data-error-for="Message" role="alert"></span>
                                 </div>
                                 <div class="col-12 form__item animate-in-up">
-                                    <button class="btn btn-default btn-hover btn-hover-accent" type="submit">
-                                        <span class="btn-caption">ارسال پیام</span>
-                                        <i class="ph-bold ph-paper-plane-tilt"></i>
+                                    <button class="btn btn-default btn-hover btn-hover-accent" id="contact-submit-btn" type="submit">
+                                        <span class="btn-caption" data-i18n="contact.submit">Send Message</span>
+                                        <i class="ph-bold ph-paper-plane-tilt" aria-hidden="true"></i>
                                     </button>
                                 </div>
                             </div>
@@ -872,45 +700,22 @@
         <div class="avatar__block">
             <div class="avatar__logo d-flex align-items-center">
                 <div class="logo__image">
-                    <!-- Your Logo Here!!! -->
-                    <img src="img/logo.svg" alt="آریان جوان - برنامه نویس فول استک مشهد">
-                    <style type="text/css">
-                        .gradient-fill {
-                            fill: url(#gradientFill);
-                        }
-                    </style>
-                    <g>
-                        <linearGradient id="gradientFill" gradientUnits="userSpaceOnUse" x1="9.9604" y1="75.0338"
-                                        x2="75.0387"
-                                        y2="9.9555">
-                            <stop offset="0" style="stop-color:var(--accent)"/>
-                            <stop offset="1" style="stop-color:var(--secondary)"/>
-                        </linearGradient>
-                        <path class="gradient-fill" d="M51,0H34C15.2,0,0,15.2,0,34v17c0,14.3,8.9,26.6,21.4,31.6c0,0,0,0,0,0l0,0C25.3,84.1,29.5,85,34,85h17
-                    c6,0,11.7-1.6,16.6-4.3c0.1-0.1,0.2-0.1,0.3-0.2C78.1,74.6,85,63.6,85,51V34C85,15.2,69.8,0,51,0z M83,51c0,10.7-5.3,20.2-13.4,26
-                    v-2.5v-3.9h3.9v-3.9h-3.9v-3.9h3.9v-3.9h-3.9H67v-3.9V51h-3.9v3.9v3.9h-2.6v3.9v3.9v3.9h-3.9h-3.9v3.9h3.9h3.9v3.9v1
-                    C61.3,81.7,56.3,83,51,83H34c-4.5,0-8.7-0.9-12.6-2.6v-2v-3.9h3.9h3.9v-3.9h-3.9h-3.9v-3.9v-3.9v-3.9H24v-3.9V51h-3.9v3.9v3.9h-2.6
-                    h-3.9v3.9h3.9v3.9h-3.9v3.9h3.9v3.9v3.9C8.2,72.8,2,62.6,2,51V34C2,16.4,16.4,2,34,2h17c17.6,0,32,14.4,32,32V51z M50.1,54.9H54
-                    v3.9v3.9h-3.9v-3.9V54.9z M33.1,54.9H37v3.9v3.9h-3.9v-3.9V54.9z M27.9,51H24v-3.9v-3.9v-3.9h3.9v3.9v3.9V51z M31.8,39.3h-3.9v-3.9
-                    h3.9V39.3z M31.8,43.2v-3.9h3.9v3.9H31.8z M63.1,47.1V51h-3.9v-3.9v-3.9v-3.9h3.9v3.9V47.1z M35.7,47.1v-3.9h3.9h3.9h3.9h3.9v3.9
-                    h-3.9h-3.9h-3.9H35.7z M59.2,39.3h-3.9v-3.9h3.9V39.3z M55.3,43.2h-3.9v-3.9h3.9V43.2z"/>
-                    </g>
-                    </svg>
+                    <img src="img/logo-mrjs1.png" alt="Arian Javan Logo - MR.JS1" class="logo__img">
                 </div>
                 <div class="logo__caption">
-                    <p>ارین جوان</p>
+                    <p data-i18n="avatar.name">Arian Javan</p>
                 </div>
             </div>
             <div class="avatar__image">
-                <img src="img/avatars/IMG_20251206_200016.jpg"
-                     alt="آریان جوان - برنامه نویس فول استک مشهد">
+                <img src="/assets/aistudio/Gemini_Generated_Image_tgm3dutgm3dutgm3_433c5f2a.jpeg"
+                     alt="Arian Javan - Full-Stack Developer Mashhad">
             </div>
         </div>
         <!-- data caption #1 -->
         <div class="avatar__block">
             <h6>
-                <small class="top">تخصص:</small>
-                برنامه نویس فول استک
+                <small class="top" data-i18n="avatar.roleLabel">Specialty:</small>
+                <span data-i18n="avatar.roleValue">Full-Stack Developer</span>
             </h6>
         </div>
         <!-- socials and CTA button -->
@@ -940,8 +745,8 @@
                 </ul>
             </div>
             <div class="avatar__btnholder">
-                <a class="btn btn-default btn-fullwidth btn-hover btn-hover-accent" href="#contact" target="_blank">
-                    <span class="btn-caption">تماس با من!</span>
+                <a class="btn btn-default btn-fullwidth btn-hover btn-hover-accent" href="#contact">
+                    <span class="btn-caption" data-i18n="avatar.cta">Contact Me!</span>
                 </a>
             </div>
         </div>
@@ -1029,7 +834,7 @@
         }
     };
 
-    imgLoad.on('done', instance => {
+    imgLoad.on('always', instance => {
         setTimeout(() => {
             hideLoader();
         }, 300);
@@ -1040,8 +845,20 @@
         hideLoader();
     }, 5000);
 </script>
+<!-- Contact Toast Notification Start -->
+<div class="contact-toast" id="form-toast" role="status" aria-live="polite" aria-hidden="true">
+    <i class="contact-toast__icon ph-bold ph-check-circle" id="form-toast-icon" aria-hidden="true"></i>
+    <span class="contact-toast__text" id="form-toast-text"></span>
+    <button type="button" class="contact-toast__close" id="form-toast-close" aria-label="بستن اعلان">
+        <i class="ph-bold ph-x" aria-hidden="true"></i>
+    </button>
+</div>
+<!-- Contact Toast Notification End -->
+
 <script src="js/app.js"></script>
+<script src="js/contact-feedback.js"></script>
 <script src="js/gallery-init.js"></script>
+<script type="module" src="/dist/hero/hero.js"></script>
 <!-- Load Scripts End -->
 
 </body>

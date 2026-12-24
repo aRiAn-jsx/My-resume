@@ -46,29 +46,31 @@ $(function() {
   const content = document.querySelector('body');
   const imgLoad = imagesLoaded(content);
 
-  imgLoad.on('done', instance => {
+  imgLoad.on('always', instance => {
 
     document.getElementById("loaderContent").classList.add("fade-out");
     setTimeout(() => {
       document.getElementById("loader").classList.add("loaded");
     }, 300);
 
-    gsap.set(".animate-headline", {y: 50, opacity: 0});
-    ScrollTrigger.batch(".animate-headline", {
-      interval: 0.1,
-      batchMax: 4,
-      duration: 6,
-      onEnter: batch => gsap.to(batch, {
-        opacity: 1, 
-        y: 0,
-        ease: 'sine',
-        stagger: {each: 0.15, grid: [1, 4]}, 
-        overwrite: true
-      }),
-      onLeave: batch => gsap.set(batch, {opacity: 1, y: 0, overwrite: true}),
-      onEnterBack: batch => gsap.to(batch, {opacity: 1, y: 0, stagger: 0.15, overwrite: true}),
-      onLeaveBack: batch => gsap.set(batch, {opacity: 0, y: 50, overwrite: true})
-    });
+    if (document.querySelector(".animate-headline")) {
+      gsap.set(".animate-headline", {y: 50, opacity: 0});
+      ScrollTrigger.batch(".animate-headline", {
+        interval: 0.1,
+        batchMax: 4,
+        duration: 6,
+        onEnter: batch => gsap.to(batch, {
+          opacity: 1, 
+          y: 0,
+          ease: 'sine',
+          stagger: {each: 0.15, grid: [1, 4]}, 
+          overwrite: true
+        }),
+        onLeave: batch => gsap.set(batch, {opacity: 1, y: 0, overwrite: true}),
+        onEnterBack: batch => gsap.to(batch, {opacity: 1, y: 0, stagger: 0.15, overwrite: true}),
+        onLeaveBack: batch => gsap.set(batch, {opacity: 0, y: 50, overwrite: true})
+      });
+    }
 
   });
   // --------------------------------------------- //
@@ -103,16 +105,18 @@ $(function() {
   // ------------------------------------------------------------------------------ //
   // Parallax (apply parallax effect to any element with a data-speed attribute) Start
   // ------------------------------------------------------------------------------ //
-  gsap.to("[data-speed]", {
-    y: (i, el) => (1 - parseFloat(el.getAttribute("data-speed"))) * ScrollTrigger.maxScroll(window) ,
-    ease: "none",
-    scrollTrigger: {
-      start: 0,
-      end: "max",
-      invalidateOnRefresh: true,
-      scrub: 0
-    }
-  });
+  if (document.querySelector("[data-speed]")) {
+    gsap.to("[data-speed]", {
+      y: (i, el) => (1 - parseFloat(el.getAttribute("data-speed"))) * ScrollTrigger.maxScroll(window) ,
+      ease: "none",
+      scrollTrigger: {
+        start: 0,
+        end: "max",
+        invalidateOnRefresh: true,
+        scrub: 0
+      }
+    });
+  }
   // --------------------------------------------- //
   // Parallax End
   // --------------------------------------------- //
@@ -303,28 +307,7 @@ $(function() {
   // --------------------------------------------- //
 
   // --------------------------------------------- //
-  // Contact Form Start
-  // --------------------------------------------- //
-  $("#contact-form").submit(function() { //Change
-		var th = $(this);
-		$.ajax({
-			type: "POST",
-			url: "mail.php", //Change
-			data: th.serialize()
-		}).done(function() {
-      $('.contact').find('.form').addClass('is-hidden');
-      $('.contact').find('.form__reply').addClass('is-visible');
-			setTimeout(function() {
-				// Done Functions
-        $('.contact').find('.form__reply').removeClass('is-visible');
-        $('.contact').find('.form').delay(300).removeClass('is-hidden');
-				th.trigger("reset");
-			}, 5000);
-		});
-		return false;
-	});
-  // --------------------------------------------- //
-  // Contact Form End
+  // Contact Form handled by js/contact-feedback.js
   // --------------------------------------------- //
 
   // --------------------------------------------- //
